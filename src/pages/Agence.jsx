@@ -32,7 +32,6 @@ const Agence = () => {
         pin: true,
         scrub:true,
        
-       
 
         onUpdate:(elm)=>{
             const imgIndex = Math.floor(elm.progress * (imgArray.length - 1));
